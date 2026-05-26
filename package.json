@@ -1,0 +1,24 @@
+{
+  "name": "nextread",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LakshyaPuripanda/NextRead#readme",
+  "bugs": {
+    "url": "https://github.com/LakshyaPuripanda/NextRead/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LakshyaPuripanda/NextRead.git"
+  },
+  "license": "ISC",
+  "author": "Lakshya Puripanda",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}
